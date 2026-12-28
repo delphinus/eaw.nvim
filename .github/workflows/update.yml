@@ -2,8 +2,9 @@ name: Update EastAsianWidth
 
 on:
   schedule:
-    # Every Monday at 00:00 UTC
-    - cron: "0 0 * * 1"
+    # Every Monday at 04:37 UTC. Scheduled runs are often delayed or dropped at
+    # the start of an hour, so avoid minute 0.
+    - cron: "37 4 * * 1"
   workflow_dispatch:
 
 permissions:
